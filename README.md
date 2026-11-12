@@ -76,7 +76,8 @@ packages/shared   zod schemas shared by both apps
 
 Work is tracked in GitHub issues, grouped in three milestones:
 
-1. **Search** — project skeleton, lego.com discovery, catalogue search and the search page.
+1. **Search** — project skeleton, lego.com discovery, the shared fetch layer, catalogue search and the
+   search page.
 2. **Prices from every adapter** — discovery and an adapter per source, the offer pipeline, the set page,
    shipping rules.
 3. **Basket and wizard** — basket, planner and wizard, database migrations, screenshots.
