@@ -43,6 +43,8 @@ order of preference — is settled in that source's discovery issue, by these ru
   fails files a question, and the probing goes on; one that is challenged ends the probing, as below.
 - A bot challenge (a response carrying `cf-mitigated: challenge`) is never run, solved, waited out or repeated, and
   no other user agent is tried: the first one ends the probing and files a question.
+- An official API that needs a key or an account the environment does not hold stops the probing at that route
+  and files a question; the API is passed over for want of a key only on that ruling.
 - The findings list every delivery to the buyer's address with its fee, free-shipping threshold and any order total
   it is limited to; the shop's shipping rule is derived from them.
 - A value the app needs — a regular price during a sale, stock, the delivery rule — that a response read in full
