@@ -18,7 +18,8 @@ lint, format check, tests.
 ## Sources
 
 - Adapter tests run against saved responses under the adapter's fixtures, never against a live site.
-- Fixtures never hold cookies, session tokens or personal data.
+- Fixtures hold only the parts of a saved response the adapter reads, with nothing added or altered, and never
+  cookies, session tokens or personal data.
 
 ## Specifications
 

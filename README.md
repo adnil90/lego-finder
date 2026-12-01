@@ -30,8 +30,24 @@ A personal tool that runs locally. It reads live shop pages, so it is not deploy
 | Toyspace | shop |
 | Tradera | marketplace: fixed-price listings of new, unopened sets; each seller ships separately |
 
+## Discovery
+
 How each source is read — official API, the JSON the site's own pages load, plain HTML, or Playwright, in that
-order of preference — is settled in that source's discovery issue.
+order of preference — is settled in that source's discovery issue, by these rules:
+
+- The source's terms of use are read and quoted first. A clause that bars the app's requests or its committed
+  fixtures on every reading stops the probing and files a question on the issue; a clause that reads both ways,
+  an AI-use clause among them, is quoted with both readings and the probing goes on.
+- A terms page that cannot be read — disallowed by robots.txt, challenged or failing — files a question, and no
+  search or product request is sent until it is ruled. A delivery-terms page that cannot be read files a question,
+  and the probing goes on.
+- A bot challenge (a response carrying `cf-mitigated: challenge`) is never run, solved, waited out or repeated, and
+  no other user agent is tried: the first one ends the probing and files a question.
+- The findings list every delivery to the buyer's address with its fee, free-shipping threshold and any order total
+  it is limited to; the shop's shipping rule is derived from them.
+- A value the app needs — a regular price during a sale, stock, the delivery rule — that a response read in full
+  does not carry files a question. A value left unread because the probing stopped on a question of its own is
+  named as unread, and waits for that ruling.
 
 ## Rules
 
@@ -39,8 +55,9 @@ order of preference — is settled in that source's discovery issue.
 - The price is the ordinary price anyone sees without logging in. Member prices, discount codes and multi-buy
   campaigns are not counted.
 - Prices are SEK including VAT.
-- Shipping per shop is a hand-kept rule — fee and free-shipping threshold for the cheapest delivery to a pickup
-  point — with the date it was checked. Tradera uses each listing's own shipping.
+- Shipping per shop is a hand-kept rule — fee and free-shipping threshold for the cheapest delivery to the
+  buyer's address — with the date it was checked. Pickup points, parcel lockers and store pickup are not
+  compared yet. Tradera uses each listing's own shipping.
 - Prices and search results are reused while younger than `OFFER_MAX_AGE`; any price row can be refreshed.
 - The wizard never plans on a price older than `OFFER_MAX_AGE`. A source that cannot be reached is named in the
   wizard and left out of the plan.
