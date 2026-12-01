@@ -28,7 +28,7 @@ A personal tool that runs locally. It reads live shop pages, so it is not deploy
 | Ebrix | shop |
 | Lekia | shop |
 | Toyspace | shop |
-| Tradera | marketplace: fixed-price listings of new, unopened sets; each seller ships separately |
+| Tradera | marketplace: fixed-price listings of new, unopened sets; each listing ships separately |
 
 ## Discovery
 
