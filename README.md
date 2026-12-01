@@ -39,8 +39,8 @@ order of preference — is settled in that source's discovery issue, by these ru
   fixtures on every reading stops the probing and files a question on the issue; a clause that reads both ways,
   an AI-use clause among them, is quoted with both readings and the probing goes on.
 - A terms page that cannot be read — disallowed by robots.txt, challenged or failing — files a question, and no
-  search or product request is sent until it is ruled. A delivery-terms page that cannot be read files a question,
-  and the probing goes on.
+  search or product request is sent until it is ruled. A delivery-terms page that robots.txt disallows or that
+  fails files a question, and the probing goes on; one that is challenged ends the probing, as below.
 - A bot challenge (a response carrying `cf-mitigated: challenge`) is never run, solved, waited out or repeated, and
   no other user agent is tried: the first one ends the probing and files a question.
 - The findings list every delivery to the buyer's address with its fee, free-shipping threshold and any order total
