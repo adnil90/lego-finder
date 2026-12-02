@@ -50,6 +50,9 @@ order of preference — is settled in that source's discovery issue, by these ru
 - A value the app needs — a regular price during a sale, stock, the delivery rule — that a response read in full
   does not carry files a question. A value left unread because the probing stopped on a question of its own is
   named as unread, and waits for that ruling.
+- When no set the source sells is on sale on the day of discovery, the findings say so and the user is told to
+  check by hand; the sale part is deferred to an issue of its own for that source, created then, and the adapter
+  is built without it until that issue is done.
 
 ## Rules
 
