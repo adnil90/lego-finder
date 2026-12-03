@@ -16,6 +16,8 @@ A personal tool that runs locally. It reads live shop pages, so it is not deploy
 - **Basket** — sets and quantities, kept between visits.
 - **Wizard** — the cheapest split of the basket across shops, shipping included, with a link to each set's
   page at the shop to buy it from.
+- **LEGO Insiders value** — each offer and the wizard's plan show the LEGO Insiders value the purchase earns, in
+  kronor, beside the price; it never lowers a price or changes the plan.
 
 ## Sources
 
@@ -98,11 +100,11 @@ packages/shared   zod schemas shared by both apps
 
 Work is tracked in GitHub issues, grouped in three milestones:
 
-1. **Search** — project skeleton, lego.com discovery, the shared fetch layer, catalogue search and the
-   search page.
+1. **Search** — project skeleton, lego.com discovery, Rebrickable and Brickset discovery, the shared fetch
+   layer, catalogue search and the search page.
 2. **Prices from every adapter** — discovery and an adapter per source, the offer pipeline, the set page,
    shipping rules.
-3. **Basket and wizard** — basket, planner and wizard, database migrations, screenshots.
+3. **Basket and wizard** — basket, planner and wizard, LEGO Insiders value, database migrations, screenshots.
 
 ## Getting started
 
